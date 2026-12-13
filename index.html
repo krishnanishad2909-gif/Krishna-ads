@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Krishna Ads connects advertisers with publishers across websites and mobile apps.">
+<title>Krishna Ads — Advertise. Publish. Grow.</title>
+<style>
+:root{--navy:#101b3d;--blue:#3157d5;--sky:#eaf0ff;--ink:#18213a;--muted:#66708a;--line:#e5e9f2;--bg:#f7f8fc;--green:#13845b}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;color:var(--navy)}
+.logo{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,#3157d5,#6c8cff);display:grid;place-items:center;color:#fff;font-weight:900}
+nav{display:flex;align-items:center;gap:24px;color:#4f5870;font-size:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 17px;border-radius:11px;background:var(--blue);color:#fff;font-weight:700;border:0;cursor:pointer}
+.btn.secondary{background:#eef2ff;color:var(--blue)}.hero{padding:76px 0 60px;background:radial-gradient(circle at 85% 15%,#dce5ff 0,transparent 30%),linear-gradient(135deg,#101b3d,#1c3477);color:white}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.eyebrow{color:#b9caff;font-size:13px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase}
+h1{font-size:clamp(38px,5vw,58px);line-height:1.08;margin:14px 0 18px;letter-spacing:-1.7px}
+.hero p{color:#d9e2ff;max-width:590px;font-size:17px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.hero .secondary{background:#fff;color:var(--navy)}
+.preview{background:#fff;color:var(--ink);padding:23px;border-radius:20px;box-shadow:0 20px 60px #07112e55}
+.preview-top{display:flex;justify-content:space-between;align-items:center;font-weight:800;margin-bottom:18px}
+.pill{font-size:11px;background:#e8f8f1;color:var(--green);padding:5px 9px;border-radius:30px}
+.stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.stat{background:#f5f7fc;border-radius:13px;padding:16px}.stat strong{display:block;font-size:25px;color:var(--navy)}.stat span{font-size:12px;color:var(--muted)}
+.preview-note{font-size:12px;color:var(--muted);margin:15px 0 0}
+section{padding:62px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 32px}.section-head h2{font-size:32px;color:var(--navy);margin:0 0 8px}.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:#fff;border:1px solid var(--line);border-radius:17px;padding:24px}.icon{width:44px;height:44px;background:var(--sky);color:var(--blue);border-radius:13px;display:grid;place-items:center;font-size:21px}.card h3{margin:15px 0 6px;color:var(--navy)}.card p{margin:0;color:var(--muted);font-size:14px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}.num{font-size:12px;color:var(--blue);font-weight:900;letter-spacing:1px}
+.cta{background:#edf2ff;border:1px solid #dce5ff;border-radius:22px;padding:32px;display:flex;justify-content:space-between;align-items:center;gap:20px}.cta h2{margin:0;color:var(--navy)}.cta p{margin:5px 0 0;color:var(--muted)}
+footer{background:var(--navy);color:#dce4ff;padding:30px 0;margin-top:60px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px}.disclaimer{color:#aebce8;max-width:650px;margin-top:10px;font-size:12px}
+.modal{display:none;position:fixed;inset:0;background:#07112eb8;z-index:10;padding:20px;overflow:auto}.modal.show{display:grid;place-items:center}.dialog{background:white;border-radius:18px;padding:25px;width:min(520px,100%);position:relative}.close{position:absolute;right:15px;top:12px;border:0;background:none;font-size:25px;cursor:pointer}
+label{display:block;font-weight:700;font-size:13px;margin:13px 0 5px}input,select,textarea{width:100%;padding:12px;border:1px solid #dce1ed;border-radius:10px;font:inherit;background:#fff}textarea{min-height:85px;resize:vertical}.form-msg{font-size:13px;color:var(--green);margin-top:12px}
+@media(max-width:760px){nav{display:none}.hero{padding:55px 0}.hero-grid{grid-template-columns:1fr}.cards,.steps{grid-template-columns:1fr}.cta{align-items:flex-start;flex-direction:column}.nav{height:64px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#"><span class="logo">K</span><span>Krishna Ads</span></a>
+<nav><a href="#how">How it works</a><a href="#advertisers">Advertisers</a><a href="#publishers">Publishers</a><a href="#about">About</a></nav>
+<a class="btn" href="#join">Get Started</a>
+</div></header>
+<main>
+<div class="hero"><div class="wrap hero-grid">
+<div><div class="eyebrow">A simple ad network concept</div><h1>Advertise.<br>Publish. Grow.</h1>
+<p>Krishna Ads aims to connect businesses with website and app publishers. Promote your brand, discover ad opportunities and grow together.</p>
+<div class="hero-actions"><button class="btn" onclick="openForm('Advertiser')">I’m an Advertiser</button><button class="btn secondary" onclick="openForm('Publisher')">I’m a Publisher</button></div>
+</div>
+<div class="preview"><div class="preview-top"><span>Krishna Ads Overview</span><span class="pill">DEMO PREVIEW</span></div>
+<div class="stat-grid"><div class="stat"><strong>₹0</strong><span>Demo earnings</span></div><div class="stat"><strong>0</strong><span>Live campaigns</span></div><div class="stat"><strong>0</strong><span>Publishers</span></div><div class="stat"><strong>0</strong><span>Advertisers</span></div></div>
+<p class="preview-note">Demo figures only. No live ads, payments or tracking are active yet.</p></div>
+</div></div>
+<section id="how"><div class="wrap"><div class="section-head"><h2>How Krishna Ads works</h2><p>एक ही जगह पर Advertisers और Publishers को जोड़ने का हमारा लक्ष्य।</p></div>
+<div class="steps"><div class="step"><div class="num">01 / ADVERTISER</div><h3>Create a campaign</h3><p>अपने बिज़नेस और विज्ञापन की जानकारी साझा करें।</p></div><div class="step"><div class="num">02 / KRISHNA ADS</div><h3>Review & match</h3><p>हमारी योजना में campaign review और सही publisher matching शामिल होगी।</p></div><div class="step"><div class="num">03 / PUBLISHER</div><h3>Display approved ads</h3><p>अनुमति और तकनीकी setup के बाद publisher विज्ञापन दिखा सकेगा।</p></div></div></div></section>
+<section id="advertisers"><div class="wrap"><div class="section-head"><h2>For Advertisers</h2><p>अपने products, services या business को नए लोगों तक पहुँचाने की शुरुआत करें।</p></div>
+<div class="cards"><div class="card"><div class="icon">📣</div><h3>Promote your brand</h3><p>अपने campaign का उद्देश्य और audience बताएं।</p></div><div class="card"><div class="icon">🧾</div><h3>Campaign enquiry</h3><p>बजट और creative details के साथ enquiry भेजें।</p></div><div class="card"><div class="icon">🤝</div><h3>Direct support</h3><p>शुरुआती stage में campaign details manually review की जाएँगी।</p></div></div></div></section>
+<section id="publishers"><div class="wrap"><div class="section-head"><h2>For Publishers</h2><p>Website या app owners अपनी publishing details साझा कर सकते हैं।</p></div>
+<div class="cards"><div class="card"><div class="icon">🌐</div><h3>Website publishers</h3><p>अपनी website और audience के बारे में जानकारी दें।</p></div><div class="card"><div class="icon">📱</div><h3>App publishers</h3><p>अपने mobile app और ad placement की जानकारी दें।</p></div><div class="card"><div class="icon">📊</div><h3>Transparent process</h3><p>किसी भी earning या placement से पहले terms स्पष्ट होंगी।</p></div></div></div></section>
+<section id="join"><div class="wrap"><div class="cta"><div><h2>Let’s grow together.</h2><p>Advertiser या Publisher के रूप में अपनी enquiry भेजें।</p></div><button class="btn" onclick="openForm('General Enquiry')">Join Krishna Ads</button></div></div></section>
+<section id="about"><div class="wrap"><div class="section-head"><h2>About Krishna Ads</h2><p>Krishna Ads is an early-stage project concept. We are building the platform step by step, starting with advertiser and publisher enquiries.</p></div></div></section>
+</main>
+<footer><div class="wrap foot"><div><strong>Krishna Ads</strong><div>Advertise. Publish. Grow.</div></div><div>Contact: Add your business email before launch</div></div><div class="wrap disclaimer">Important: This is a free starter website/demo. It does not currently serve ads, collect payments, verify traffic, provide publisher earnings, or connect to YouTube. Never promise guaranteed views or income. Add a real contact address, privacy policy and terms before collecting personal information.</div></footer>
+<div class="modal" id="modal" role="dialog" aria-modal="true"><div class="dialog"><button class="close" onclick="closeForm()" aria-label="Close">×</button><h2 id="formTitle">Join Krishna Ads</h2><p style="color:#66708a;font-size:14px">This demo form opens an email draft only if you connect it later. For now, copy the details shown after submitting.</p>
+<form id="leadForm"><label for="role">I am a</label><select id="role"><option>Advertiser</option><option>Publisher</option><option>General Enquiry</option></select>
+<label for="person">Name</label><input id="person" required placeholder="Your name">
+<label for="contact">Email or phone</label><input id="contact" required placeholder="Your contact details">
+<label for="asset">Website / App / Business</label><input id="asset" placeholder="Optional">
+<label for="details">Message</label><textarea id="details" placeholder="Tell us what you need"></textarea>
+<button class="btn" style="margin-top:15px;width:100%" type="submit">Prepare enquiry</button><div class="form-msg" id="formMsg"></div></form></div></div>
+<script>
+function openForm(role){document.getElementById('modal').classList.add('show');document.getElementById('role').value=role;document.getElementById('formTitle').textContent=role==='General Enquiry'?'Join Krishna Ads':role+' Registration';}
+function closeForm(){document.getElementById('modal').classList.remove('show')}
+document.getElementById('leadForm').addEventListener('submit',function(e){e.preventDefault();const data={role:document.getElementById('role').value,name:document.getElementById('person').value,contact:document.getElementById('contact').value,websiteOrBusiness:document.getElementById('asset').value,message:document.getElementById('details').value};const text=Object.entries(data).map(([k,v])=>k+': '+v).join('\n');if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(()=>{document.getElementById('formMsg').textContent='Enquiry details copied. This demo does not send or store your information.'}).catch(()=>{document.getElementById('formMsg').textContent=text})}else{document.getElementById('formMsg').textContent=text}});
+document.getElementById('modal').addEventListener('click',e=>{if(e.target.id==='modal')closeForm()});
+</script>
+</body></html>
